@@ -5,7 +5,7 @@ const app = express();
 app.use(cors({ origin: '*' }));
 app.use(express.json({ limit: '10mb' }));
 
-const API_KEY = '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';
+const API_KEY = process.env.ANTHROPIC_API_KEY;
 
 app.get('/', (req, res) => res.send('FloodSim proxy is running!'));
 
